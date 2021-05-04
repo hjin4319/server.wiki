@@ -5,7 +5,6 @@
 
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
-    |userID|Int|MySQL에서 자동 생성|X|
     |userEmail|String||O|
     |userPwd|String||O|
     |userName|String||O|
@@ -15,16 +14,9 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |userID|Int|MySQL에서 자동 생성|
-    |userEmail|String||
-    |userPwd|String||
-    |userName|String||
+    |code|Int||
+    |message|String||
+    |data|User|생성된 유저 정보|
 
 * User
-
-    |name|type|description|
-    |:---:|:---:|:---:|
-    |.|.|.|
-    |.|.|.|
-    |.|.|.|
-    |.|.|.|
+* Sample
