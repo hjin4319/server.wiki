@@ -5,7 +5,7 @@
 
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
-    |userID|Int|DB에서 자동 생성|X|
+    |userID|Int|MySQL에서 자동 생성|X|
     |userEmail|String||O|
     |userPwd|String||O|
     |userName|String||O|
