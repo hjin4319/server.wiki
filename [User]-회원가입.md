@@ -5,9 +5,9 @@
 
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
-    |userId|String|학번||
-    |userName|String|이름||
-    |userPhone|String|전화번호(-제외)||
+    |userId|String|학번|O|
+    |userName|String|이름|O|
+    |userPhone|String|전화번호(-제외)|O|
 
 
 * Response 
