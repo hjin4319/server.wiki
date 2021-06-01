@@ -13,4 +13,4 @@
     |status|Int||
     |success|Boolean||
     |message|String||
-    |data|||
+    |data|Data||
