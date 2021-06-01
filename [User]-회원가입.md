@@ -14,7 +14,7 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |code|Int||
+    |status|Int||
     |success|Boolean||
     |message|String||
     |data|||
