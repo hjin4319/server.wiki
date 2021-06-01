@@ -20,7 +20,7 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |imageUrl|String|S3에 등록된 시간표 이미지 Url|
+    |imageUrl|String|S3에 등록된 시간표 이미지 url|
 
 * Sample
 ~~~
