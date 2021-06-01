@@ -15,3 +15,4 @@
     |code|Int||
     |success|Boolean||
     |message|String||
+    |data|||
