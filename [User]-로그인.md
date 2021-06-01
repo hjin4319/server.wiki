@@ -6,7 +6,7 @@
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
     |userId|String|학번|O|
-    |userPwd|String|비밀번호(DEFAULT: userPhone)|O|
+    |userPwd|String|비밀번호(DEFAULT: 회원가입 시 userPhone)|O|
 
 * Response 
 
