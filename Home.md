@@ -13,7 +13,7 @@
 
     |url|method|기능|
     |:---:|:---:|:---:|
-    |/user/timetable|GET|[시간표]|
+    |/user/timetable|GET|[시간표](https://github.com/hjin4319/server/wiki/%5BUser%5D-%EC%8B%9C%EA%B0%84%ED%91%9C)|
 
 > # 에러코드
 * 공통 
