@@ -22,7 +22,7 @@
     |imageUrl|String|S3에 등록된 시간표 이미지 Url|
 
 * Sample
-
+~~~
     {
         "status": 200,
         "success": true,
@@ -31,4 +31,4 @@
             "imageUrl": "https://adviser-timetable.s3.ap-northeast-2.amazonaws.com/timetable.PNG"
         }
     }
-
+~~~
