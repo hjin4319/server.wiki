@@ -15,9 +15,8 @@
     |name|type|description|
     |:---:|:---:|:---:|
     |code|Int||
-    |success|boolean||
+    |success|Boolean||
     |message|String||
-    |data|User|생성된 유저 정보|
 
 * User
 * Sample
