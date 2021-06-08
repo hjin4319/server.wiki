@@ -31,7 +31,7 @@
         "status": 200,
         "success": true,
         "message": "어드바이저 공지사항 불러오기 성공.",
-        "data": {
+        "data": [
             {
                    "Id": 1,
                    "Title": "Android Studio 설치 안내",
@@ -44,6 +44,6 @@
                    "Contents": "SWAD 관련 내용입니다.",
                    "Date": "2019-06-13"
             }
-        }
+        ]
     }
 ~~~
