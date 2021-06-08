@@ -8,8 +8,6 @@
     |:---:|:---:|:---:|
     |/user/join|POST|[회원가입](https://github.com/hjin4319/server/wiki/%5BUser%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|
     |/user/login|POST|[로그인](https://github.com/hjin4319/server/wiki/%5BUser%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|
-    |/user/language|POST|[담당언어1, 2](https://github.com/hjin4319/server/wiki/%5BUser%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|
-    |/user/login|POST|[로그인](https://github.com/hjin4319/server/wiki/%5BUser%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|
 
 * 시간표 
 
