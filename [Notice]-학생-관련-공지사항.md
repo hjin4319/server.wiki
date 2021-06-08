@@ -1,4 +1,4 @@
-> # 어드바이저 공지사항
+> # 학생 관련 공지사항
     GET /notice/student
 
 * Request Body (from-data) 
