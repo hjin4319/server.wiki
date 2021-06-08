@@ -29,7 +29,7 @@
         "success": true,
         "message": "답변 전 질문개수 불러오기 성공 (1).",
         "data": {
-            'beforeAns1': beforeAns1
+            'beforeAns1': 'JAVA'
         }
     }
 ~~~
