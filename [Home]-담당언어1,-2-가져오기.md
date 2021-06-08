@@ -28,7 +28,7 @@
     {
         "status": 200,
         "success": true,
-        "message": "어드바이저 공지사항 불러오기 성공.",
+        "message": "담당언어1, 2 가져오기 성공.",
         "data": {
                   'userLang1': 'Python',
                   'userLang2': 'C++
