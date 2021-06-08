@@ -1,4 +1,4 @@
-> # 담당언어1, 2
+> # 담당언어1, 2 업데이트
     POST /home/language
 
 * Request Body (from-data) 
