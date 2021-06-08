@@ -21,7 +21,7 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |beforeAns1|String|담당언어1에 해당하는 답변 전 질문개수|
+    |beforeAns1|Int|담당언어1에 해당하는 답변 전 질문개수|
 
 * Sample
 ~~~
@@ -30,7 +30,7 @@
         "success": true,
         "message": "답변 전 질문개수 불러오기 성공 (1).",
         "data": {
-            'beforeAns1': 'JAVA'
+            'beforeAns1': 3
         }
     }
 ~~~
