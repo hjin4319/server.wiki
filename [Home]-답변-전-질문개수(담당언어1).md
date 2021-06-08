@@ -20,8 +20,7 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |lang1|String|담당언어1|
-    |lang2|String|담당언어2|
+    |beforeAns1|String|담당언어1에 해당하는 답변 전 질문개수|
 
 * Sample
 ~~~
