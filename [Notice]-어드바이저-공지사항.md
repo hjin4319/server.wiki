@@ -20,9 +20,9 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |id|Int|어드바이저 공지사항 게시글 고유 번호|
-    |title|String|어드바이저 공지사항 게시글 제목|
-    |contents|String|어드바이저 공지사항 게시글 내용|
+    |id|Int 배열|어드바이저 공지사항 게시글 고유 번호|
+    |title|String 배열|어드바이저 공지사항 게시글 제목|
+    |contents|String 배열|어드바이저 공지사항 게시글 내용|
 
 * Sample
 ~~~
