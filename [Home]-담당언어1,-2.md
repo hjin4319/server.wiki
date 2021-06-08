@@ -5,6 +5,7 @@
 
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
+    |userId|String|학번|O|
     |userLang1|String|담당언어1|O|
     |userLang2|String|담당언어2|O|
 
