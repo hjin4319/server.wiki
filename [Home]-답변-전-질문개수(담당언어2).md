@@ -21,7 +21,7 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |beforeAns1|Int|담당언어2에 해당하는 답변 전 질문개수|
+    |beforeAns2|Int|담당언어2에 해당하는 답변 전 질문개수|
 
 * Sample
 ~~~
