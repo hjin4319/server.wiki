@@ -20,7 +20,9 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |imageUrl|String|S3에 등록된 시간표 이미지 url|
+    |id|Int|어드바이저 공지사항 게시글 고유 번호|
+    |title|String|어드바이저 공지사항 게시글 제목|
+    |contents|Int|어드바이저 공지사항 게시글 내용|
 
 * Sample
 ~~~
@@ -29,9 +31,9 @@
         "success": true,
         "message": "이미지 로드 성공",
         "data": {
-            'id': 2,
-            'title': "어드바이저 근무 일지 작성 안내",
-            'contents': SWAD 관련 내용입니다.
+            'id': [1, 2, 3],
+            'title': ['Android Studio 설치 안내', '어드바이저 근무 일지 작성 안내' 'JAVA 환경 변수 설정'],
+            'contents': ['프로그램 설치 관련 내용입니다.', 'SWAD 관련 내용입니다.', '환경 변수 관련 내용입니다.']
         }
     }
 ~~~
