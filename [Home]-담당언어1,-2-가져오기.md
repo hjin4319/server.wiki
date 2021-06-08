@@ -1,5 +1,5 @@
 > # 담당언어1, 2 가져오기
-    GET /home/language
+    GET /home/language/:userId
 
 * Request Body (from-data) 
 
