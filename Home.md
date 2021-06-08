@@ -14,16 +14,16 @@
     |url|method|기능|
     |:---:|:---:|:---:|
     |/home/timetable|GET|[시간표](https://github.com/hjin4319/server/wiki/%5BUser%5D-%EC%8B%9C%EA%B0%84%ED%91%9C)|
-    |/home/language|POST|[담당언어1, 2](https://github.com/hjin4319/server/wiki/%5BUser%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|
-    |/home/beforeAns1|GET|[답변 전 질문개수(담당언어1)](https://github.com/hjin4319/server/wiki/%5BUser%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|
-    |/home/beforeAns2|GET|[답변 전 질문개수(담당언어2)](https://github.com/hjin4319/server/wiki/%5BUser%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|
+    |/home/language|POST|담당언어1, 2|
+    |/home/beforeAns1|GET|답변 전 질문개수(담당언어1)|
+    |/home/beforeAns2|GET|답변 전 질문개수(담당언어2)|
 
 * [공지사항] 공지사항/글  
 
     |url|method|기능|
     |:---:|:---:|:---:|
-    |/notice/adviser|GET|[어드바이저 공지사항](https://github.com/hjin4319/server/wiki/%5BUser%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|
-    |/notice/student|GET|[학생 관련 공지사항](https://github.com/hjin4319/server/wiki/%5BUser%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)| 
+    |/notice/adviser|GET|어드바이저 공지사항|
+    |/notice/student|GET|학생 관련 공지사항| 
 
 > # 에러코드
 * 공통 
