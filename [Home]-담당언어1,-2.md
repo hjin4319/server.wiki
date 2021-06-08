@@ -32,7 +32,7 @@
         "message": "담당언어 업데이트 성공.",
         "data": {
             "lang1": "JAVA",
-            "lang1": "JS",
+            "lang1": "JS"
         }
     }
 ~~~
