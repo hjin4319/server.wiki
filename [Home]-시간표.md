@@ -1,5 +1,5 @@
 > # 시간표
-    GET /user/timetable
+    GET /home/timetable
 
 * Request Body (from-data) 
 
