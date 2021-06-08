@@ -21,8 +21,8 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |lang1|String|담당언어1|
-    |lang2|String|담당언어2|
+    |lang1|String|담당언어1(DEFAULT: NULL)|
+    |lang2|String|담당언어2(DEFAULT: NULL)|
 
 * Sample
 ~~~
