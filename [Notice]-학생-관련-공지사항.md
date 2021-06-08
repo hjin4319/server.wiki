@@ -20,10 +20,10 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |id|Int 배열|학생 공지사항 게시글 고유 번호|
-    |title|String 배열|학생 공지사항 게시글 제목|
-    |contents|String 배열|학생 공지사항 게시글 내용|
-    |date|String 배열|학생 공지사항 게시글 작성 날짜|
+    |Id|Int 배열|학생 공지사항 게시글 고유 번호|
+    |Title|String 배열|학생 공지사항 게시글 제목|
+    |Contents|String 배열|학생 공지사항 게시글 내용|
+    |Date|String 배열|학생 공지사항 게시글 작성 날짜|
 
 * Sample
 ~~~
