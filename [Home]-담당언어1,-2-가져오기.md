@@ -5,7 +5,7 @@
 
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
-    |userId|String|학번|
+    |userId|String|학번|O|
 
 * Response 
 
