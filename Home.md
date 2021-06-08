@@ -14,7 +14,7 @@
     |url|method|기능|
     |:---:|:---:|:---:|
     |/home/timetable|GET|[시간표](https://github.com/hjin4319/server/wiki/%5BUser%5D-%EC%8B%9C%EA%B0%84%ED%91%9C)|
-    |/home/language|POST|[담당언어1, 2](https://github.com/hjin4319/server/wiki/%5BHome%5D-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B4-1,-2)|
+    |/home/language|POST|[담당언어1, 2](https://github.com/hjin4319/server/wiki/%5BHome%5D-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B41,-2)|
     |/home/beforeAns1|GET|답변 전 질문개수(담당언어1)|
     |/home/beforeAns2|GET|답변 전 질문개수(담당언어2)|
 
