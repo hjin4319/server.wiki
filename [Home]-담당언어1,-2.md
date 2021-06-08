@@ -6,7 +6,7 @@
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
     |userLang1|String|담당언어1|O|
-    |userLang1|String|담당언어1|O|
+    |userLang2|String|담당언어2|O|
 
 * Response 
 
@@ -21,7 +21,8 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |imageUrl|String|S3에 등록된 시간표 이미지 url|
+    |lang1|String|담당언어1|
+    |lang2|String|담당언어2|
 
 * Sample
 ~~~
