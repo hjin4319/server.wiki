@@ -31,7 +31,7 @@
         "status": 200,
         "success": true,
         "message": "어드바이저 공지사항 불러오기 성공.",
-        "data": [
+        "notice": [
             {
                    "Id": 1,
                    "Title": "Android Studio 설치 안내",
