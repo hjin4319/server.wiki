@@ -31,7 +31,7 @@
         "status": 200,
         "success": true,
         "message": "학생 관련 공지사항 불러오기 성공.",
-        "data": [
+        "notice": [
             {
                    "Id": 1,
                    "Title": "구루2 통합 질문 ",
