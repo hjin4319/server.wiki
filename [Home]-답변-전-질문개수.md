@@ -30,8 +30,9 @@
        "success": true,
        "message": "답변 전 질문개수 가져오기 성공.",
        "data": {
-           "userLang1": 6,
-           "userLang2": 8
+           "beforeAns1": 6,
+           "beforeAns2": 8
     }
+}
 }
 ~~~
