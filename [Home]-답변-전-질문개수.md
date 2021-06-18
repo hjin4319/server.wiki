@@ -21,7 +21,8 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |beforeAns|Int|담당언어1에 해당하는 답변 전 질문개수|
+    |beforeAns1|Int|담당언어1에 해당하는 답변 전 질문개수|
+    |beforeAns2|Int|담당언어2에 해당하는 답변 전 질문개수|
 
 * Sample
 ~~~
@@ -30,7 +31,8 @@
         "success": true,
         "message": "답변 전 질문개수 불러오기 성공.",
         "data": {
-            'beforeAns': 3
+            'beforeAns1': 3
+            'beforeAns2': 3
         }
     }
 ~~~
