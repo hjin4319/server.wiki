@@ -1,5 +1,5 @@
 > # 답변 전 질문개수
-    GET /home/beforeAns1
+    GET /home/beforeAns
 
 * Request Body (from-data) 
 
