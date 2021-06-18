@@ -1,4 +1,4 @@
-> # 답변 전 질문개수(담당언어1)
+> # 답변 전 질문개수
     GET /home/beforeAns1
 
 * Request Body (from-data) 
@@ -6,7 +6,7 @@
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
     |userId|String|학번|O|
-    |userLang1|String|담당언어1|O|
+    |userLang|String|담당언어|O|
 
 * Response 
 
@@ -21,16 +21,16 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |beforeAns1|Int|담당언어1에 해당하는 답변 전 질문개수|
+    |beforeAns|Int|담당언어1에 해당하는 답변 전 질문개수|
 
 * Sample
 ~~~
     {
         "status": 200,
         "success": true,
-        "message": "답변 전 질문개수 불러오기 성공 (1).",
+        "message": "답변 전 질문개수 불러오기 성공.",
         "data": {
-            'beforeAns1': 3
+            'beforeAns': 3
         }
     }
 ~~~
