@@ -1,6 +1,5 @@
 > # 답변 전 질문개수 
-    GET /home/beforeAns:userId     
-    Path  
+    GET /home/beforeAns:userId (Path)
 
 * Request Body (from-data) 
 
