@@ -1,5 +1,5 @@
 > # 답변 전 질문개수 
-    ~~~ Path ~~~
+    Path 
     GET /home/beforeAns:userId
 
 * Request Body (from-data) 
