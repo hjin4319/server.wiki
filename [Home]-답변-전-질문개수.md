@@ -1,5 +1,5 @@
-> # 답변 전 질문개수
-    GET /home/beforeAns
+> # 답변 전 질문개수 (Path)
+    GET /home/beforeAns:userId
 
 * Request Body (from-data) 
 
@@ -26,12 +26,12 @@
 * Sample
 ~~~
     {
-        "status": 200,
-        "success": true,
-        "message": "답변 전 질문개수 불러오기 성공.",
-        "data": {
-            'beforeAns1': 3,
-            'beforeAns2': 4
-        }
+       "status": 200,
+       "success": true,
+       "message": "답변 전 질문개수 가져오기 성공.",
+       "data": {
+           "userLang1": 6,
+           "userLang2": 8
     }
+}
 ~~~
