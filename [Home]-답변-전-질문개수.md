@@ -6,7 +6,6 @@
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
     |userId|String|학번|O|
-    |userLang|String|담당언어|O|
 
 * Response 
 
