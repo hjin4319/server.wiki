@@ -1,4 +1,5 @@
-> # 답변 전 질문개수 (Path)
+> # 답변 전 질문개수 
+    ~~~ Path ~~~
     GET /home/beforeAns:userId
 
 * Request Body (from-data) 
