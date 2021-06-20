@@ -25,7 +25,7 @@
     |Languages|String|질문과 관련된 언어|
     |Writer|String|질문 작성자(학생)|
 
-* Sample1
+* Sample 1 (All or Null)
 ~~~
 {
     "status": 200,
@@ -50,7 +50,7 @@
 }
 ~~~
 
-* Sameple2
+* Sameple 2 (담당언어 선택되어 있을 때)
 ~~~
 {
     "status": 200,
