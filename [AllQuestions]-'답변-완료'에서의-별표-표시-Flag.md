@@ -23,7 +23,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "답변 완료의 별표 표시 업데이트 성공.",
+    "message": "'답변 완료'의 별표 표시 업데이트 성공.",
     "data": {
         "token": null
     }
