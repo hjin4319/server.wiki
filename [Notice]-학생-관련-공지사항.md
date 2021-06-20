@@ -16,7 +16,7 @@
     |message|String||
     |data|{notice}||
 
-* Data
+* Notice
 
     |name|type|description|
     |:---:|:---:|:---:|
