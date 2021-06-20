@@ -25,7 +25,7 @@
     |Languages|String|질문과 관련된 언어|
     |Writer|String|질문 작성자(학생)|
 
-* Sample
+* Sample1
 ~~~
 {
     "status": 200,
@@ -44,6 +44,25 @@
                 "Title": "Android Studio에서 Kotlin 사용하고 싶어요.",
                 "Languages": "Kotlin",
                 "Writer": "박은하"
+            }
+        ]
+    }
+}
+~~~
+
+* Sameple2
+~~~
+{
+    "status": 200,
+    "success": true,
+    "message": "답변 중 해당 언어에 해당하는 질문 목록 불러오기 성공.",
+    "data": {
+        "questions": [
+            {
+                "Id": 5,
+                "Title": "DB Where절 관련 질문이 있습니다.",
+                "Languages": "데이터베이스",
+                "Writer": "강유진"
             }
         ]
     }
