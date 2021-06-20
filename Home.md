@@ -28,6 +28,10 @@
 
 * [답변 중]  
 
+    |url|method|기능|
+    |:---:|:---:|:---:|
+    |/questions/:lang|GET|[상단 탭에서 따라 필터링 (ALL, 담당언어1, 담당언어2)](https://github.com/hjin4319/server/wiki/)|
+
 
 > # 에러코드
 * 공통 
