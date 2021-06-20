@@ -1,4 +1,4 @@
-> # 어드바이저 공지사항
+> # 어드바이저 공지사항 (목록)
     GET /notice/adviser
 
 * Request Body (from-data) 
