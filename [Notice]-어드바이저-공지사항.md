@@ -16,14 +16,14 @@
     |message|String||
     |data|{notice}||
 
-* Data
+* Notice
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |Id|Int 배열|게시글 고유 번호|
-    |Title|String 배열|제목|
-    |Contents|String 배열|내용|
-    |Date|String 배열|날짜|
+    |Id|Int|게시글 고유 번호|
+    |Title|String|제목|
+    |Contents|String|내용|
+    |Date|String|날짜|
 
 * Sample
 ~~~
