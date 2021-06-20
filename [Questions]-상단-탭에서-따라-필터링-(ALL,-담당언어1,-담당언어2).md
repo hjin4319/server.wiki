@@ -44,42 +44,6 @@
                 "Title": "Android Studio에서 Kotlin 사용하고 싶어요.",
                 "Languages": "Kotlin",
                 "Writer": "박은하"
-            },
-            {
-                "Id": 3,
-                "Title": "C언어로 스택 구현하기 질문 드려요.",
-                "Languages": "자료구조",
-                "Writer": "최승희"
-            },
-            {
-                "Id": 4,
-                "Title": "Java Runtime 에러가 납니다.",
-                "Languages": "Java",
-                "Writer": "홍채연"
-            },
-            {
-                "Id": 5,
-                "Title": "DB Where절 관련 질문이 있습니다.",
-                "Languages": "데이터베이스",
-                "Writer": "강유진"
-            },
-            {
-                "Id": 6,
-                "Title": "C언어 변수 선언 질문 드립니다.",
-                "Languages": "C",
-                "Writer": "이다인"
-            },
-            {
-                "Id": 7,
-                "Title": "Class와 Struct 차이 궁금합니다.",
-                "Languages": "Swift",
-                "Writer": "신현주"
-            },
-            {
-                "Id": 8,
-                "Title": "파이썬 self 매개 변수 관련해서 질문 드립니다.",
-                "Languages": "Python",
-                "Writer": "노지아"
             }
         ]
     }
