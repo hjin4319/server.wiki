@@ -33,14 +33,3 @@
         }
     }
 ~~~
-
-* 작성 예시 
-~~~
-{
-    "userId" : "2017111386",
-    "title" : "Kotlin과 Java 비교",
-    "lesson" : "모바일 프로그래밍",
-    "link" : "https://youtu.be/GcIkrq-mwtg",
-    "contents" : "Kotlin 문법과 Java 문법 비교 내용입니다."
-}
-~~~
