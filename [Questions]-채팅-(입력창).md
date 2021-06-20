@@ -16,14 +16,12 @@
     |message|String||
     |data|{writer, languages, title, contents, chatList}|질문 작성자 (학생), 질문과 관련된 언어, 질문 제목, 질문 내용, 하단에 표기될 채팅 내역|
 
-* Questions
+* ChatList
 
-    |name|type|description|
-    |:---:|:---:|:---:|
-    |Id|Int|게시글 고유 번호|
-    |Title|String|질문 제목|
-    |Languages|String|질문과 관련된 언어|
-    |Writer|String|질문 작성자(학생)|
+    |example|type|code|description|
+    |:---:|:---:|:---:|:---:|
+    |아, 그랬군요. 그건 이렇게 수정하면 됩니다.|String|chatList[i].[0]|chatList에서 i번째에 저장된 내용|
+    |False|Boolean|chatList[i].[1]|chatList에서 i번째에 저장된 내용의 Boolean값 (True: 학생이 작성, False: 어드바이저가 작성)|
 
 * Sample 
 ~~~
