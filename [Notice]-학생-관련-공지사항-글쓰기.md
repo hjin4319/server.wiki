@@ -1,4 +1,4 @@
-> # 담당언어1, 2 업데이트
+> # 학생 관련 공지사항 글쓰기
     POST /notice/student/write
 
 * Request Body (from-data) 
