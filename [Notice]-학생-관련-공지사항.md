@@ -14,7 +14,7 @@
     |status|Int||
     |success|Boolean||
     |message|String||
-    |data|Data||
+    |data|{notice}||
 
 * Data
 
@@ -25,7 +25,7 @@
     |Lesson|String|수업|
     |Link|String|(유튜브)링크|
     |Contents|String|내용|
-    |Date|String |작성 날짜|
+    |Date|String|작성 날짜|
 
 * Sample
 ~~~
