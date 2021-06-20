@@ -20,10 +20,12 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |Id|Int 배열|학생 공지사항 게시글 고유 번호|
-    |Title|String 배열|학생 공지사항 게시글 제목|
-    |Contents|String 배열|학생 공지사항 게시글 내용|
-    |Date|String 배열|학생 공지사항 게시글 작성 날짜|
+    |Id|Int|게시글 고유 번호|
+    |Title|String|제목|
+    |Lesson|String|수업|
+    |Link|String|(유튜브)링크|
+    |Contents|String|내용|
+    |Date|String |작성 날짜|
 
 * Sample
 ~~~
@@ -33,17 +35,29 @@
         "message": "학생 관련 공지사항 불러오기 성공.",
         "notice": [
             {
-                   "Id": 1,
-                   "Title": "구루2 통합 질문 ",
-                   "Contents": "구루2 많이 묻는 질문입니다.",
-                   "Date": "2019-03-19"
+                "Id": 1,
+                "Title": "Android Studio 설치 및 기초 설정",
+                "Lesson": "Java 프로그래밍 기초",
+                "Link": "https://youtu.be/tAF40LXS6Go",
+                "Contents": "프로그램 툴 설치에 관한 내용입니다.",
+                "Date": "2021-03-09"
             },
             {
-                   "Id": 2,
-                   "Title": "파이썬 문법 기초",
-                   "Contents": "파이썬의 간단한 문법 안내입니다. ",
-                   "Date": "2019-05-30"
-           }
+                "Id": 2,
+                "Title": "Java 환경 변수 설정",
+                "Lesson": "모바일 프로그래밍",
+                "Link": "https://youtu.be/cWyrDPu-tfY",
+                "Contents": "환경 변수 추가 및 수정에 관한 내용입니다.",
+                "Date": "2021-03-15"
+            },
+            {
+                "Id": 3,
+                "Title": "Python 설치 오류",
+                "Lesson": "빅데이터",
+                "Link": "https://youtu.be/Lnr6VOyMeWg",
+                "Contents": "CMD를 통한 설치 오류 해결 방법입니다.",
+                "Date": "2021-04-27"
+            }
        ]
     }
 ~~~
