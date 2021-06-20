@@ -39,7 +39,7 @@
 
     |url|method|기능|
     |:---:|:---:|:---:|
-    |/allQuestions/starFlag|POST|['답변 완료'에서의 별표 표시 Flag](https://github.com/hjin4319/server/wiki/%5BQuestions%5D-%EC%83%81%EB%8B%A8-%ED%83%AD%EC%97%90%EC%84%9C-%EB%94%B0%EB%9D%BC-%ED%95%84%ED%84%B0%EB%A7%81-(ALL,-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B41,-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B42))|
+    |/allQuestions/starFlag|POST|['답변 완료'에서의 별표 표시 Flag](https://github.com/hjin4319/server/wiki/%5BAllQuestions%5D-'%EB%8B%B5%EB%B3%80-%EC%99%84%EB%A3%8C'%EC%97%90%EC%84%9C%EC%9D%98-%EB%B3%84%ED%91%9C-%ED%91%9C%EC%8B%9C-Flag)|
 
 
 
