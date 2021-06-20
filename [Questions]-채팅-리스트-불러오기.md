@@ -1,4 +1,4 @@
-> # 상단 탭에서 따라 필터링 (ALL, 담당언어1, 담당언어2)
+> # 채팅 리스트 불러오기 
     GET /questions/chat/:questionId (Path)
 
 * Request Body (from-data) 
