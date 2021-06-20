@@ -32,7 +32,7 @@
     |:---:|:---:|:---:|
     |/questions/:lang|GET|[상단 탭에서 따라 필터링 (ALL, 담당언어1, 담당언어2)](https://github.com/hjin4319/server/wiki/%5BQuestions%5D-%EC%83%81%EB%8B%A8-%ED%83%AD%EC%97%90%EC%84%9C-%EB%94%B0%EB%9D%BC-%ED%95%84%ED%84%B0%EB%A7%81-(ALL,-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B41,-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B42))|
     |/questions/chat/:questionId|GET|[채팅 리스트 불러오기](https://github.com/hjin4319/server/wiki/%5BQuestions%5D-%EC%B1%84%ED%8C%85-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)|
-    |/questions/chat/write|POST|[채팅 쓰기 (입력)](https://github.com/hjin4319/server/wiki/%5BQuestions%5D-%EC%B1%84%ED%8C%85-(%EC%9E%85%EB%A0%A5%EC%B0%BD))|
+    |/questions/chat/write|POST|[채팅 쓰기 (입력)](https://github.com/hjin4319/server/wiki/%5BQuestions%5D-%EC%B1%84%ED%8C%85-%EC%93%B0%EA%B8%B0-(%EC%9E%85%EB%A0%A5)|
 
 
 * [모든 질문]  
