@@ -22,9 +22,6 @@
 
 * Data
 
-    |name|type|description|
-    |:---:|:---:|:---:|
-
 * Sample
 ~~~
     {
