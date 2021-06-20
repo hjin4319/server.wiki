@@ -33,31 +33,25 @@
         "status": 200,
         "success": true,
         "message": "학생 관련 공지사항 불러오기 성공.",
-        "notice": [
-            {
-                "Id": 1,
-                "Title": "Android Studio 설치 및 기초 설정",
-                "Lesson": "Java 프로그래밍 기초",
-                "Link": "https://youtu.be/tAF40LXS6Go",
-                "Contents": "프로그램 툴 설치에 관한 내용입니다.",
-                "Date": "2021-03-09"
-            },
-            {
-                "Id": 2,
-                "Title": "Java 환경 변수 설정",
-                "Lesson": "모바일 프로그래밍",
-                "Link": "https://youtu.be/cWyrDPu-tfY",
-                "Contents": "환경 변수 추가 및 수정에 관한 내용입니다.",
-                "Date": "2021-03-15"
-            },
-            {
-                "Id": 3,
-                "Title": "Python 설치 오류",
-                "Lesson": "빅데이터",
-                "Link": "https://youtu.be/Lnr6VOyMeWg",
-                "Contents": "CMD를 통한 설치 오류 해결 방법입니다.",
-                "Date": "2021-04-27"
-            }
-       ]
+        "data": {
+            "notice": [
+                {
+                    "Id": 1,
+                    "Title": "Android Studio 설치 및 기초 설정",
+                    "Lesson": "Java 프로그래밍 기초",
+                    "Link": "https://youtu.be/tAF40LXS6Go",
+                    "Contents": "프로그램 툴 설치에 관한 내용입니다.",
+                    "Date": "2021-03-09"
+                },
+                {
+                    "Id": 2,
+                    "Title": "Java 환경 변수 설정",
+                    "Lesson": "모바일 프로그래밍",
+                    "Link": "https://youtu.be/cWyrDPu-tfY",
+                    "Contents": "환경 변수 추가 및 수정에 관한 내용입니다.",
+                    "Date": "2021-03-15"
+                }
+            ]
+        }
     }
 ~~~
