@@ -22,7 +22,7 @@
 
     |url|method|기능|
     |:---:|:---:|:---:|
-    |/notice/adviser|GET|[어드바이저 공지사항](https://github.com/hjin4319/server/wiki/%5BNotice%5D-%EC%96%B4%EB%93%9C%EB%B0%94%EC%9D%B4%EC%A0%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD)|
+    |/notice/adviser|GET|[어드바이저 공지사항 (목록)](https://github.com/hjin4319/server/wiki/%5BNotice%5D-%EC%96%B4%EB%93%9C%EB%B0%94%EC%9D%B4%EC%A0%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-(%EB%AA%A9%EB%A1%9D))|
     |/notice/student|GET|[학생 관련 공지사항 (목록)](https://github.com/hjin4319/server/wiki/%5BNotice%5D-%ED%95%99%EC%83%9D-%EA%B4%80%EB%A0%A8-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-(%EB%AA%A9%EB%A1%9D))| 
     |/notice/student/write|POST|[학생 관련 공지사항 글쓰기](https://github.com/hjin4319/server/wiki/%5BNotice%5D-%ED%95%99%EC%83%9D-%EA%B4%80%EB%A0%A8-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EA%B8%80%EC%93%B0%EA%B8%B0)| 
 
