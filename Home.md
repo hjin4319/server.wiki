@@ -31,6 +31,7 @@
     |url|method|기능|
     |:---:|:---:|:---:|
     |/questions/:lang|GET|[상단 탭에서 따라 필터링 (ALL, 담당언어1, 담당언어2)](https://github.com/hjin4319/server/wiki/%5BQuestions%5D-%EC%83%81%EB%8B%A8-%ED%83%AD%EC%97%90%EC%84%9C-%EB%94%B0%EB%9D%BC-%ED%95%84%ED%84%B0%EB%A7%81-(ALL,-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B41,-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B42))|
+    |/questions/chat/:questionId|GET|[채팅(입력창)](https://github.com/hjin4319/server/wiki/))|
 
 
 > # 에러코드
