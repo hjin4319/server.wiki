@@ -21,7 +21,7 @@
     |example|type|code|description|
     |:---:|:---:|:---:|:---:|
     |아, 그랬군요. 그건 이렇게 수정하면 됩니다.|String|chatList[i].[0]|chatList에서 i번째에 저장된 내용|
-    |False|Boolean|chatList[i].[1]|chatList에서 i번째에 저장된 내용의 Boolean값 (True: 학생이 작성, False: 어드바이저가 작성)|
+    |false|Boolean|chatList[i].[1]|chatList에서 i번째에 저장된 내용의 Boolean값 (true: 학생이 작성, false: 어드바이저가 작성)|
 
 * Sample 
 ~~~
@@ -37,19 +37,19 @@
         "chatList": [
             [
                 "아, 그랬군요. 그건 이렇게 수정하면 됩니다.",
-                "False"
+                "false"
             ],
             [
                 "그렇군요! 그런데 이건 뭔가요?",
-                "True"
+                "true"
             ],
             [
                 "그건 이렇게 되기 때문에 이런 결과가 나오는 겁니다.",
-                "False"
+                "false"
             ],
             [
                 "아, 그렇군요! 이해 됐습니다. 감사해요!",
-                "True"
+                "true"
             ]
         ]
     }
