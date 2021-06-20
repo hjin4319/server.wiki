@@ -1,4 +1,4 @@
-> # 학생 관련 공지사항
+> # 학생 관련 공지사항 (목록)
     GET /notice/student
 
 * Request Body (from-data) 
