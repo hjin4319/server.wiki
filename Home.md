@@ -41,7 +41,7 @@
     |:---:|:---:|:---:|
     |/allQuestions/starFlag|POST|['답변 완료'에서의 별표 표시 Flag](https://github.com/hjin4319/server/wiki/%5BAllQuestions%5D-'%EB%8B%B5%EB%B3%80-%EC%99%84%EB%A3%8C'%EC%97%90%EC%84%9C%EC%9D%98-%EB%B3%84%ED%91%9C-%ED%91%9C%EC%8B%9C-Flag)|
     |/allQuestions/organizeFlag|POST|['자주 묻는 질문'에서의 답변 정리 필요, 답변 정리 완료 Flag](https://github.com/hjin4319/server/wiki/%5BAllQuestions%5D-'%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8'%EC%97%90%EC%84%9C%EC%9D%98-%EB%8B%B5%EB%B3%80-%EC%A0%95%EB%A6%AC-%ED%95%84%EC%9A%94,--%EB%8B%B5%EB%B3%80-%EC%A0%95%EB%A6%AC-%EC%99%84%EB%A3%8C-Flag)|
-    |/allQuestions/:ansStatus/:langStatus/:lang1/:lang2|GET|[[모든 질문]에서 2중 필터링된 질문 리스트 가져오기](https://github.com/hjin4319/server/wiki/%5BAllQuestions%5D-'%EB%8B%B5%EB%B3%80-%EC%A0%84,-%EB%8B%B5%EB%B3%80-%EC%99%84%EB%A3%8C,-%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8'%ED%83%AD%EA%B3%BC-'ALL,-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B41,-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B42'%ED%83%AD%EC%97%90-%EC%9D%98%ED%95%B4-2%EC%A4%91-%ED%95%84%ED%84%B0%EB%A7%81%EB%90%9C-%EC%A7%88%EB%AC%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
+    |/allQuestions/:ansStatus/:langStatus/:lang1/:lang2|GET|[[모든 질문]에서 질의응답 상태 및 담당언어로 2중 필터링된 질문 리스트 가져오기](https://github.com/hjin4319/server/wiki/%5BAllQuestions%5D-'%EB%8B%B5%EB%B3%80-%EC%A0%84,-%EB%8B%B5%EB%B3%80-%EC%99%84%EB%A3%8C,-%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8'%ED%83%AD%EA%B3%BC-'ALL,-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B41,-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B42'%ED%83%AD%EC%97%90-%EC%9D%98%ED%95%B4-2%EC%A4%91-%ED%95%84%ED%84%B0%EB%A7%81%EB%90%9C-%EC%A7%88%EB%AC%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
 
 
 > # 에러코드
