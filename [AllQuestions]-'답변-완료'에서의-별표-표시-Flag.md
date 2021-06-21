@@ -6,7 +6,7 @@
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
     |questionId|String|질문 게시글 고유 번호|O|
-    |starFlag|Boolean|별표 Flag('자주 묻는 질문'으로 넘어감: true, '자주 묻는 질문'으로 넘어가지 않음: false|O|
+    |starFlag|Boolean|별표 Flag ('자주 묻는 질문'으로 넘어감: true, '자주 묻는 질문'으로 넘어가지 않음: false)|O|
 
 * Response 
 
