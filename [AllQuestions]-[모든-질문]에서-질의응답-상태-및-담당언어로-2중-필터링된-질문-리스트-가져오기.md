@@ -32,7 +32,7 @@
     |StarFlag|Boolean|'답변 완료'에서 '자주 묻는 질문'으로 넘길지 말지를 결정하는 별표 표시 Flag (넘김: true, 넘기지 않음: false)|
     |OrganizeFlag|Boolean|'자주 묻는 질문'에서 답변 정리 필요, 답변 정리 완료를 표시하는 Flag (정리 완료: true, 정리 필요: false)|
 
-* Sample 1
+* Sample 1 (답변 전)
 ~~~
 
     "status": 200,
@@ -85,7 +85,7 @@
 }
 ~~~
 
-* Sample 2
+* Sample 2 (답변 완료)
 ~~~
 {
     "status": 200,
@@ -107,6 +107,25 @@
     }
 ~~~
 
-* Sample 3
+* Sample 3 (자주 묻는 질문)
 ~~~
+{
+    "status": 200,
+    "success": true,
+    "message": "자주 묻는 질문 + 선택한 담당언어1 + 불러오기 성공.",
+    "data": {
+        "questions": [
+            {
+                "Id": 2,
+                "Writer": "박은하",
+                "Languages": "Kotlin",
+                "Title": "Android Studio에서 Kotlin 사용하고 싶어요.",
+                "Contents": "Kotlin 질문 내용입니다.",
+                "AnsStatus": "done",
+                "StarFlag": 1,
+                "OrganizeFlag": 1
+            }
+        ]
+    }
+}
 ~~~
