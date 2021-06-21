@@ -17,36 +17,91 @@
     |status|Int||
     |success|Boolean||
     |message|String||
-    |data|{notice}||
+    |data|{questions}|2중 필터링된 질문 리스트|
 
-* Notice
+* Questions
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |Id|Int|게시글 고유 번호|
-    |Title|String|제목|
-    |Contents|String|내용|
-    |Date|String|작성 날짜|
+    |Id|Int|질문 게시글 고유 번호|
+    |Writer|Int|질문 게시글 작성자 (학생)|
+    |Languages|Int|질문 게시글과 관련된 언어|
+    |Title|String|질문 제목|
+    |Contents|String|질문 내용|
+    |AnsStatus|String|질의응답 상태 (답변 전: "before", 답변 완료: "done")|
+    |StarFlag|Boolean|'답변 완료'에서 '자주 묻는 질문'으로 넘길지 말지를 결정하는 별표 표시 Flag (넘김: true, 넘기지 않음: false)|
+    |OrganizeFlag|Boolean|'자주 묻는 질문'에서 답변 정리 필요, 답변 정리 완료를 표시하는 Flag (정리 완료: true, 정리 필요: false)|
 
-* Sample
+* Sample 1 
 ~~~
-  {
+{
     "status": 200,
     "success": true,
-    "message": "학생 공지사항 불러오기 성공.",
+    "message": "답변 전 + 선택한 담당언어2 + 불러오기 성공.",
     "data": {
-        "notice": [
+        "questions": [
+            {
+                "Id": 7,
+                "Writer": "신현주",
+                "Languages": "Swift",
+                "Title": "Class와 Struct 차이 궁금합니다.",
+                "Contents": "Swift 질문 내용입니다.",
+                "AnsStatus": "before",
+                "StarFlag": 0,
+                "OrganizeFlag": 0
+            }
+        ]
+    }
+}
+~~~
+
+* Sample 2
+~~~
+
+    "status": 200,
+    "success": true,
+    "message": "답변 전 + ALL + 불러오기 성공.",
+    "data": {
+        "questions": [
             {
                 "Id": 1,
-                "Title": "Android Studio 설치 및 기초 설정",
-                "Contents": "프로그램 툴 설치에 관한 내용입니다.",
-                "Date": "2021-03-09"
+                "Writer": "김수진",
+                "Languages": "C++",
+                "Title": "C++ 2차원 배열 질문 드립니다.",
+                "Contents": "C++ 2차원 배열에서 첫 번째 배열과 두 번째 배열을 각각 랜덤으로 받아 두 배열을 더하는 것인데요. 근데 실행하면 a,b 배열이 모두 같은 배열로 떠요... 어떻게 고쳐야 할까요?",
+                "AnsStatus": "before",
+                "StarFlag": 0,
+                "OrganizeFlag": 0
             },
             {
-                "Id": 2,
-                "Title": "Java 환경 변수 설정",
-                "Contents": "환경 변수 추가 및 수정에 관한 내용입니다.",
-                "Date": "2021-03-15"
+                "Id": 4,
+                "Writer": "홍채연",
+                "Languages": "Java",
+                "Title": "Java Runtime 에러가 납니다.",
+                "Contents": "Java 질문 내용입니다.",
+                "AnsStatus": "before",
+                "StarFlag": 0,
+                "OrganizeFlag": 0
+            },
+            {
+                "Id": 6,
+                "Writer": "이다인",
+                "Languages": "C",
+                "Title": "C언어 변수 선언 질문 드립니다.",
+                "Contents": "C 언어 질문 내용 입니다.",
+                "AnsStatus": "before",
+                "StarFlag": 0,
+                "OrganizeFlag": 0
+            },
+            {
+                "Id": 7,
+                "Writer": "신현주",
+                "Languages": "Swift",
+                "Title": "Class와 Struct 차이 궁금합니다.",
+                "Contents": "Swift 질문 내용입니다.",
+                "AnsStatus": "before",
+                "StarFlag": 0,
+                "OrganizeFlag": 0
             }
         ]
     }
