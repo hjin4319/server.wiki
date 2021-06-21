@@ -6,7 +6,7 @@
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
     |questionId|String|질문 게시글 고유 번호|O|
-    |organizeFlag|Boolean|답변 정리 필요, 완료 Flag(공지 작성 화면으로 넘어감: true, 공지 작성 화면으로 넘어가지 않음: false|O|
+    |organizeFlag|Boolean|답변 정리 필요, 완료 Flag (공지 작성 화면으로 넘어감: true, 공지 작성 화면으로 넘어가지 않음: false)|O|
 
 * Response 
 
