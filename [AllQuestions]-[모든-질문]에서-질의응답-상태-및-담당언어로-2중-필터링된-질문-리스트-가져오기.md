@@ -37,18 +37,18 @@
 {
     "status": 200,
     "success": true,
-    "message": "답변 전 + 선택한 담당언어2 + 불러오기 성공.",
+    "message": "답변 완료 + 선택한 담당언어1 + 불러오기 성공.",
     "data": {
         "questions": [
             {
-                "Id": 7,
-                "Writer": "신현주",
-                "Languages": "Swift",
-                "Title": "Class와 Struct 차이 궁금합니다.",
-                "Contents": "Swift 질문 내용입니다.",
-                "AnsStatus": "before",
-                "StarFlag": 0,
-                "OrganizeFlag": 0
+                "Id": 2,
+                "Writer": "박은하",
+                "Languages": "Kotlin",
+                "Title": "Android Studio에서 Kotlin 사용하고 싶어요.",
+                "Contents": "Kotlin 질문 내용입니다.",
+                "AnsStatus": "done",
+                "StarFlag": 1,
+                "OrganizeFlag": 1
             }
         ]
     }
