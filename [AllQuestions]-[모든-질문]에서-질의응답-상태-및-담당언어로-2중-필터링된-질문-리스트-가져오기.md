@@ -24,13 +24,13 @@
     |name|type|description|
     |:---:|:---:|:---:|
     |Id|Int|질문 게시글 고유 번호|
-    |Writer|Int|질문 게시글 작성자 (학생)|
-    |Languages|Int|질문 게시글과 관련된 언어|
+    |Writer|String|질문 게시글 작성자 (학생)|
+    |Languages|String|질문 게시글과 관련된 언어|
     |Title|String|질문 제목|
     |Contents|String|질문 내용|
     |AnsStatus|String|질의응답 상태 (답변 전: "before", 답변 완료: "done")|
-    |StarFlag|Boolean|'답변 완료'에서 '자주 묻는 질문'으로 넘길지 말지를 결정하는 별표 표시 Flag (넘김: true, 넘기지 않음: false)|
-    |OrganizeFlag|Boolean|'자주 묻는 질문'에서 답변 정리 필요, 답변 정리 완료를 표시하는 Flag (정리 완료: true, 정리 필요: false)|
+    |StarFlag|Int|'답변 완료'에서 '자주 묻는 질문'으로 넘길지 말지를 결정하는 별표 표시 Flag (넘김: 1(true), 넘기지 않음: 0(false))|
+    |OrganizeFlag|Int|'자주 묻는 질문'에서 답변 정리 필요, 답변 정리 완료를 표시하는 Flag (정리 완료: 1(true), 정리 필요: 0(false))|
 
 * Sample 1 (답변 전)
 ~~~
