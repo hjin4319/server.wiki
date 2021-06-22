@@ -18,10 +18,10 @@
 
 * ChatList
 
-    |example|type|code|description|
-    |:---:|:---:|:---:|:---:|
-    |아, 그랬군요. 그건 이렇게 수정하면 됩니다.|String|chatList[i].[0]|chatList에서 i번째에 저장된 내용|
-    |false|Boolean|chatList[i].[1]|chatList에서 i번째에 저장된 내용의 Boolean값 (true: 학생이 작성, false: 어드바이저가 작성)|
+    |name|type|description|
+    |:---:|:---:|:---:|
+    |chat|String|채팅 내용|
+    |flag|Boolean|해당 내용(chat)을 학생이 보낸 것인지 어드바이저가 보낸 것인지 구분 (학생: true, 어드바이저: false)|
 
 * Sample (questionId = 1로 해서 테스트해 볼 것)
 ~~~
