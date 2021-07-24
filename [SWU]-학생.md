@@ -9,11 +9,10 @@
     |/user/join|POST|[회원가입](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D-%5BUser%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|
     |/user/login|POST|[로그인](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D-%5BUser%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|
 
-* [홈] 공지사항/수강 과목/시간표  
+* [홈] 공지사항/수강과목/시간표  
 
     |url|method|기능|
     |:---:|:---:|:---:|
-    |/home/language|POST|[담당언어1, 2 업데이트](https://github.com/hjin4319/server/wiki/%5BHome%5D-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B41,-2-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)|
-    |/home/language/:userId|GET|[담당언어1, 2 가져오기](https://github.com/hjin4319/server/wiki/%5BHome%5D-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B41,-2-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
-    |/home/beforeAns|GET|[답변 전 질문개수](https://github.com/hjin4319/server/wiki/%5BHome%5D-%EB%8B%B5%EB%B3%80-%EC%A0%84-%EC%A7%88%EB%AC%B8%EA%B0%9C%EC%88%98)|
+    |/home/language|POST|[수강과목 업데이트](https://github.com/hjin4319/server/wiki/%5BHome%5D-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B41,-2-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)|
+    |/home/language/:userId|GET|[수강과목 가져오기](https://github.com/hjin4319/server/wiki/%5BHome%5D-%EB%8B%B4%EB%8B%B9%EC%96%B8%EC%96%B41,-2-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
     |/home/timetable|GET|[시간표](https://github.com/hjin4319/server/wiki/%5BHome%5D-%EC%8B%9C%EA%B0%84%ED%91%9C)|
