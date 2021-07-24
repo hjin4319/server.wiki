@@ -36,7 +36,7 @@
         "message": "수강과목이 2개 선택되어 있습니다.",
         "data": {
             "userSub1": "Java",
-            "userSub1": "자료구조"
+            "userSub2": "자료구조"
         }
     }
 ~~~
