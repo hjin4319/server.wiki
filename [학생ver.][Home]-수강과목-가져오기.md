@@ -16,17 +16,17 @@
     |message|String||
     |data|Data||
 
-* Data
+* Data (가변적)
 
     |name|type|description|
     |:---:|:---:|:---:|
     |userLang1|String|수강과목1|
     |userLang2|String|수강과목2|
-    |userLang2|String|수강과목3|
-    |userLang2|String|수강과목4|
-    |userLang2|String|수강과목5|
-    |userLang2|String|수강과목6|
-    |userLang2|String|수강과목7|
+    |userLang3|String|수강과목3|
+    |userLang4|String|수강과목4|
+    |userLang5|String|수강과목5|
+    |userLang6|String|수강과목6|
+    |userLang7|String|수강과목7|
 
 * Sample
 ~~~
