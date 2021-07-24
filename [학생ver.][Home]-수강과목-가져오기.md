@@ -20,13 +20,13 @@
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |userLang1|String|수강과목1|
-    |userLang2|String|수강과목2|
-    |userLang3|String|수강과목3|
-    |userLang4|String|수강과목4|
-    |userLang5|String|수강과목5|
-    |userLang6|String|수강과목6|
-    |userLang7|String|수강과목7|
+    |userSub1|String|수강과목1|
+    |userSub2|String|수강과목2|
+    |userSub3|String|수강과목3|
+    |userSub4|String|수강과목4|
+    |userSub5|String|수강과목5|
+    |userSub6|String|수강과목6|
+    |userSub7|String|수강과목7|
 
 * Sample
 ~~~
