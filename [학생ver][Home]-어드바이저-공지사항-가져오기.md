@@ -1,4 +1,4 @@
-> # 어드바이저 공지사항 가져오기 (목록)
+> # 어드바이저 공지사항 가져오기
     GET home/notice/adviser
 
 * Request Body (from-data) 
@@ -34,13 +34,13 @@
     "data": {
         "notice": [
             {
-                "Id": 1,
+                "Id": 2,
                 "Title": "Android Studio 설치 및 기초 설정",
                 "Contents": "프로그램 툴 설치에 관한 내용입니다.",
                 "Date": "2021-03-09"
             },
             {
-                "Id": 2,
+                "Id": 1,
                 "Title": "Java 환경 변수 설정",
                 "Contents": "환경 변수 추가 및 수정에 관한 내용입니다.",
                 "Date": "2021-03-15"
