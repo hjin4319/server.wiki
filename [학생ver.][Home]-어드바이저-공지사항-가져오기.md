@@ -36,6 +36,13 @@
     "data": {
         "notice": [
             {
+                "Id": 3,
+                "Title": "Python 설치 오류",
+                "Lesson": "빅데이터",
+                "Link": "Null",
+                "Contents": "CMD를 통한 설치 오류 해결 방법입니다.",
+                "Date": "2021-04-15"
+            },
                 "Id": 2,
                 "Title": "Java 환경 변수 설정",
                 "Lesson": "모바일 프로그래밍",
