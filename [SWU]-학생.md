@@ -13,7 +13,6 @@
 
     |url|method|기능|
     |:---:|:---:|:---:|
-    |/home/notice|POST|공지사항 가져오기|
-    |/home/subject|POST|수강과목 업데이트|
-    |/home/subject/:userId|GET|[수강과목 가져오기](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BHome%5D-%EC%88%98%EA%B0%95%EA%B3%BC%EB%AA%A9-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
+    |/home/notice/adviser|GET|어드바이저 공지사항 가져오기|
+    |/home/notice/subject|GET|과목별 공지사항 가져오기|
     |/home/timetable|GET|[시간표](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BHome%5D-%EC%8B%9C%EA%B0%84%ED%91%9C)|
