@@ -22,6 +22,8 @@
     |:---:|:---:|:---:|
     |Id|Int|게시글 고유 번호|
     |Title|String|제목|
+    |Lesson|String|과목|
+    |Link|String|유튜브 링크|
     |Contents|String|내용|
     |Date|String|작성 날짜|
 
