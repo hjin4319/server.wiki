@@ -9,10 +9,35 @@
     |/user/join|POST|[회원가입](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BUser%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|
     |/user/login|POST|[로그인](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BUser%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)|
 
-* [홈] 공지사항/수강과목/시간표  
+* [홈]   
 
     |url|method|기능|
     |:---:|:---:|:---:|
     |/home/notice/adviser|GET|[어드바이저 공지사항 가져오기](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BHome%5D-%EC%96%B4%EB%93%9C%EB%B0%94%EC%9D%B4%EC%A0%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
     |/home/notice/subject|GET|과목별 공지사항 가져오기|
     |/home/timetable|GET|[시간표](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BHome%5D-%EC%8B%9C%EA%B0%84%ED%91%9C)|
+
+* [질의응답 중] 
+
+    |url|method|기능|
+    |:---:|:---:|:---:|
+    |/question/myList|GET|자신의 질문 목록 가져오기|
+    |/question/myChat|GET|자신의 채팅 내역 가져오기|
+
+* [질문하기] 
+
+    |url|method|기능|
+    |:---:|:---:|:---:|
+    |/write/myQuestion|POST|질문 작성하기|
+
+* [자주 묻는 질문] 
+
+    |url|method|기능|
+    |:---:|:---:|:---:|
+    |/faq/list|GET|수강과목에 따른 질문 목록 가져오기|
+
+* [마이페이지] 
+
+    |url|method|기능|
+    |:---:|:---:|:---:|
+    ||||
