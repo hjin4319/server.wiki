@@ -28,7 +28,7 @@
 
     |url|method|기능|
     |:---:|:---:|:---:|
-    |/write/myQuestion|POST|질문 작성하기|
+    |/write/myQuestion|POST|[질문 작성하기](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BHome%5D-%EC%A7%88%EB%AC%B8-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)|
 
 * [자주 묻는 질문] 
 
