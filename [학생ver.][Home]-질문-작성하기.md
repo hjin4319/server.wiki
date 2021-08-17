@@ -5,6 +5,7 @@
 
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
+    |userId|String|학번|O|
     |languages|String|수강 과목|O|
     |title|String|제목|O|
     |contents|String|내용|O|
