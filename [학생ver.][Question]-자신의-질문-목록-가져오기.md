@@ -16,12 +16,15 @@
     |message|String||
     |data|Data||
 
-* Data
+* myList
 
     |name|type|description|
     |:---:|:---:|:---:|
-    |userLang1|String|담당언어1|
-    |userLang2|String|담당언어2|
+    |Id|Int|게시글 고유 번호|
+    |Writer|String|작성자|
+    |Languages|String|수강 과목|
+    |Title|String|제목|
+    |Contents|String|내용|
 
 * Sample
 ~~~
@@ -48,9 +51,6 @@
         ]
     }
 }
-
-
-
 ~~~
 
 
