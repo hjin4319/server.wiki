@@ -14,9 +14,9 @@
     |status|Int||
     |success|Boolean||
     |message|String||
-    |data|{questions}||
+    |data|{faqList}||
 
-* Questions
+* faqList
 
     |name|type|description|
     |:---:|:---:|:---:|
