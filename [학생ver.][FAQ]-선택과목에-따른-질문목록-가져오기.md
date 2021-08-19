@@ -1,4 +1,4 @@
-> # 수강과목에 따른 질문 목록 가져오기 = 상단 탭에서 따라 필터링 (ALL, 선택과목1, 선택과목2)
+> # 상단 탭에서 따라 필터링 (ALL, 선택과목1, 선택과목2)
     GET /questions/:lang (Path)
 
 * Request Body (from-data) 
@@ -30,7 +30,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "답변 중 ALL 질문 목록 불러오기 성공.",
+    "message": "ALL 질문 목록 불러오기 성공.",
     "data": {
         "questions": [
             {
@@ -55,7 +55,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "답변 중 해당 언어에 해당하는 질문 목록 불러오기 성공.",
+    "message": "선택 과목에 해당하는 질문 목록 불러오기 성공.",
     "data": {
         "questions": [
             {
