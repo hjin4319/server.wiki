@@ -5,7 +5,7 @@
 
     |name|type|description|required|
     |:---:|:---:|:---:|:---:|
-    |lang|String|선택된 과목(ALl or 선택과목1 or 선택과목2 or Null)|O|
+    |lesson|String|선택된 과목(ALl or 선택과목1 or 선택과목2 or Null)|O|
 
 * Response 
 
