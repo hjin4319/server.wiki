@@ -37,14 +37,14 @@
             {
                 "Id": 2,
                 "Writer": "진서현",
-                "Subject": "자료구조",
+                "Lesson": "자료구조",
                 "Title": "[소융] 자료구조(01) 과제 공지",
                 "Date": "2021-04-06"
             },
             {
                 "Id": 1,
                 "Writer": "김수진",
-                "Subject": "Java",
+                "Lesson": "Java",
                 "Title": "Java 환경변수 설정에 대하여",
                 "Date": "2021-03-02"
             }
