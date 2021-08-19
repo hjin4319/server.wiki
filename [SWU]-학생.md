@@ -35,7 +35,7 @@
     |url|method|기능|
     |:---:|:---:|:---:|
     |/faq/list|GET|[선택과목에 따른 질문목록 가져오기](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BFAQ%5D-%EC%84%A0%ED%83%9D%EA%B3%BC%EB%AA%A9%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%A7%88%EB%AC%B8%EB%AA%A9%EB%A1%9D-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
-    |//|POST|북마크 표시 Flag로 [마이페이지]의 '스크랩'으로 넘기기|
+    |//|POST|[북마크 표시 Flag로 [마이페이지]의 '스크랩'으로 넘기기](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BFAQ%5D-%EB%B6%81%EB%A7%88%ED%81%AC-%ED%91%9C%EC%8B%9C-Flag%EB%A1%9C-%5B%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80%5D%EC%9D%98-'%EC%8A%A4%ED%81%AC%EB%9E%A9'%EC%9C%BC%EB%A1%9C-%EB%84%98%EA%B8%B0%EA%B8%B0)|
 
 * [마이페이지] 
 
