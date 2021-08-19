@@ -14,7 +14,7 @@
     |url|method|기능|
     |:---:|:---:|:---:|
     |/home/notice/adviser|GET|[어드바이저 공지사항 가져오기](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BHome%5D-%EC%96%B4%EB%93%9C%EB%B0%94%EC%9D%B4%EC%A0%80-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
-    |/home/notice/lesson|GET|과목별 공지사항 가져오기|
+    |/home/notice/lesson|GET|[과목별 공지사항 가져오기](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BHome%5D-%EA%B3%BC%EB%AA%A9%EB%B3%84-%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
     |/home/timetable|GET|[시간표](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BHome%5D-%EC%8B%9C%EA%B0%84%ED%91%9C)|
 
 * [질의응답 중] 
