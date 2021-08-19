@@ -23,8 +23,6 @@
     |Id|Int|게시글 고유 번호|
     |Title|String|제목|
     |Lesson|String|과목|
-    |Link|String|유튜브 링크|
-    |Contents|String|내용|
     |Date|String|작성 날짜|
 
 * Sample
@@ -39,23 +37,17 @@
                 "Id": 3,
                 "Title": "Python 설치 오류",
                 "Lesson": "빅데이터",
-                "Link": "Null",
-                "Contents": "CMD를 통한 설치 오류 해결 방법입니다.",
                 "Date": "2021-04-15"
             },
                 "Id": 2,
                 "Title": "Java 환경 변수 설정",
                 "Lesson": "모바일 프로그래밍",
-                "Link": "https://youtu.be/cWyrDPu-tfY",
-                "Contents": "환경 변수 추가 및 수정에 관한 내용입니다.",
                 "Date": "2021-03-05"
             },
             {
                 "Id": 1,
                 "Title": "Android Studio 설치 및 기초 설정",
                 "Lesson": "Java 프로그래밍 기초",
-                "Link": "https://youtu.be/tAF40LXS6Go",
-                "Contents": "프로그램 툴 설치에 관한 내용입니다.",
                 "Date": "2021-03-01"
             }
         ]
