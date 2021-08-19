@@ -34,26 +34,19 @@
     "message": "과목별 공지사항 불러오기 성공.",
     "data": {
         "notice": [
-           {
-                "Id": 11,
-                "Writer": "손태은",
-                "Subject": "Kotlin",
-                "Title": "Java와 Kotlin 비교",
-                "Date": "2021-10-06"
+            {
+                "Id": 2,
+                "Writer": "진서현",
+                "Subject": "자료구조",
+                "Title": "[소융] 자료구조(01) 과제 공지",
+                "Date": "2021-04-06"
             },
             {
-                "Id": 10,
-                "Writer": "김우진",
-                "Subject": "Swift",
-                "Title": "Swift 설치 자주 묻는 질문 모음",
-                "Date": "2021-10-02"
-            },
-            {
-                "Id": 9,
-                "Writer": "강미리",
-                "Subject": "C",
-                "Title": "C와 C++ 차이점",
-                "Date": "2021-09-16"
+                "Id": 1,
+                "Writer": "김수진",
+                "Subject": "Java",
+                "Title": "Java 환경변수 설정에 대하여",
+                "Date": "2021-03-02"
             }
         ]
     }
