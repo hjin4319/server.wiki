@@ -21,7 +21,7 @@
 
     |url|method|기능|
     |:---:|:---:|:---:|
-    |/question/myList|GET|자신의 질문 목록 가져오기|
+    |/question/myList/:userId|GET|[자신의 질문 목록 가져오기](https://github.com/hjin4319/server/wiki/%5B%ED%95%99%EC%83%9Dver.%5D%5BQuestion%5D-%EC%9E%90%EC%8B%A0%EC%9D%98-%EC%A7%88%EB%AC%B8-%EB%AA%A9%EB%A1%9D-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)|
     |/question/myChat|GET|자신의 채팅 내역 가져오기|
 
 * [질문하기] 
