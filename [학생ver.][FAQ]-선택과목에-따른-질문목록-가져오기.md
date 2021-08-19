@@ -1,5 +1,5 @@
 > # 상단 탭에서 따라 필터링 (ALL, 선택과목1, 선택과목2)
-    GET /questions/:lang (Path)
+    GET /faq/list/:lesson (Path)
 
 * Request Body (from-data) 
 
