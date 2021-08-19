@@ -22,8 +22,8 @@
     |:---:|:---:|:---:|
     |Id|Int|게시글 고유 번호|
     |Title|String|질문 제목|
-    |Languages|String|질문과 관련된 언어|
-    |Writer|String|질문 작성자(학생)|
+    |Lesson|String|선택 과목|
+    |Date|String|날짜|
 
 * Sample 1 (All 선택 or 기본값 Null로 되어 있을 때)
 ~~~
@@ -32,18 +32,24 @@
     "success": true,
     "message": "ALL 질문 목록 불러오기 성공.",
     "data": {
-        "questions": [
+        "faqList": [
             {
-                "Id": 1,
-                "Title": "C++ 2차원 배열 질문 드립니다.",
-                "Languages": "C++",
-                "Writer": "김수진"
+                "Id": 3,
+                "Title": "Python 설치 오류",
+                "Lesson": "빅데이터",
+                "Date": "2021-04-15"
             },
             {
                 "Id": 2,
-                "Title": "Android Studio에서 Kotlin 사용하고 싶어요.",
-                "Languages": "Kotlin",
-                "Writer": "박은하"
+                "Title": "Java 환경 변수 설정",
+                "Lesson": "모바일 프로그래밍",
+                "Date": "2021-03-05"
+            },
+            {
+                "Id": 1,
+                "Title": "Android Studio 설치 및 기초 설정",
+                "Lesson": "Java 프로그래밍 기초",
+                "Date": "2021-03-01"
             }
         ]
     }
@@ -59,10 +65,10 @@
     "data": {
         "questions": [
             {
-                "Id": 5,
-                "Title": "DB Where절 관련 질문이 있습니다.",
-                "Languages": "데이터베이스",
-                "Writer": "강유진"
+                "Id": 1,
+                "Title": "Android Studio 설치 및 기초 설정",
+                "Lesson": "Java 프로그래밍 기초",
+                "Date": "2021-03-01"
             }
         ]
     }
